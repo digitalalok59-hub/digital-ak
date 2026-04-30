@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="76" y="76" width="1048" height="478" rx="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="128" y="126" width="92" height="92" rx="24" fill="#2563EB"/>
+  <path d="M172 157C151 157 139 172 139 189C149 176 163 174 174 179C165 185 158 196 158 209C166 198 176 194 187 195C182 201 178 209 178 218C197 212 211 195 211 176C211 164 202 154 190 154C184 154 178 155 172 157Z" fill="white"/>
+  <text x="248" y="166" fill="#2563EB" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Digital Alok</text>
+  <text x="248" y="206" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="24">Digital marketing consultant</text>
+  <text x="128" y="322" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800">Turn clicks into customers</text>
+  <text x="128" y="390" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800">with a clearer growth system.</text>
+  <text x="128" y="468" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="30">Meta ads, landing pages, content, offers, and lead generation.</text>
+  <rect x="806" y="128" width="242" height="64" rx="20" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="832" y="168" fill="#1D4ED8" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Better leads</text>
+  <rect x="806" y="214" width="242" height="64" rx="20" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="832" y="254" fill="#047857" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Cleaner spend</text>
+  <rect x="806" y="300" width="242" height="64" rx="20" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="832" y="340" fill="#B45309" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Clear next step</text>
+</svg>
