@@ -719,8 +719,13 @@ function Footer() {
               {link.label}
             </a>
           ))}
-          <a href="https://www.linkedin.com" className="text-sm text-slate-300 hover:text-white">
-            LinkedIn
+          <a
+            href="https://wa.me/message/A7LCZWMZYPQDG1"
+            className="text-sm text-slate-300 hover:text-white"
+            target="_blank"
+            rel="noreferrer"
+          >
+            WhatsApp
           </a>
         </div>
       </div>
